@@ -4,7 +4,7 @@ langchain-community
 langchain-text-splitters
 langchain-huggingface
 langchain_google_genai
-
+beautifulsoup4
 # Document Loading
 pypdf
 
