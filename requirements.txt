@@ -1,0 +1,34 @@
+# RAG Framework
+langchain
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain_google_genai
+
+# Document Loading
+pypdf
+
+# Embeddings and Vector Database
+sentence-transformers
+faiss-cpu
+
+# Hugging Face Models
+transformers
+huggingface-hub
+accelerate
+torch
+
+# Environment Variables
+python-dotenv
+
+
+
+
+
+# Utilities
+numpy 
+
+# Vector Database
+
+chromadb
+langchain-chroma
