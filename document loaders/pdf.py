@@ -19,7 +19,7 @@ texts = text_splitter.split_documents(docs)
 
 print("Total Chunks:", len(texts))
 
-# for i, chunk in enumerate(texts):
-#     print(f"\nChunk {i+1}")
-#     print(chunk.page_content)
-#     print("Metadata:", chunk.metadata)
+for i, chunk in enumerate(texts):
+    print(f"\nChunk {i+1}")
+    print(chunk.page_content)
+    print("Metadata:", chunk.metadata)
