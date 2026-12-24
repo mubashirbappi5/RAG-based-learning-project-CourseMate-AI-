@@ -6,18 +6,7 @@ from langchain_core.prompts import ChatPromptTemplate, SystemMessagePromptTempla
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 load_dotenv()  
-# data = TextLoader("document loaders/notes.txt")
-# data = TextLoader("document loaders/GRU.pdf")
-data = PyPDFLoader("document loaders/GRU.pdf")
-docs = data.load()
 
-text_splitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(
-    encoding_name="cl100k_base",
-    chunk_size=1000,
-    chunk_overlap=200
-)
-
-chunks = text_splitter.split_documents(docs)
 
 
 template= ChatPromptTemplate.from_messages([
