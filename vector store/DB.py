@@ -1,0 +1,16 @@
+from langchain_community.vectorstores import Chroma
+
+from langchain_google_genai import GoogleGenerativeAIEmbeddings
+from dotenv import load_dotenv
+load_dotenv()
+
+from langchain_core.documents import Document
+
+
+docs =[
+    Document(page_content="This is the first document.", metadata={"source": "doc1"}),
+    Document(page_content="This is the second document.", metadata={"source": "doc2"}),
+    Document(page_content="This is the third document.", metadata={"source": "doc3"})
+]
+
+
