@@ -16,7 +16,14 @@ docs =[
 embedding_model = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
 
 vectorstore = Chroma.from_documents(
-docs, embedding_model
+docs, embedding_model, persist_directory="chroma_db"
 )
+
+
+
+result = vectorstore.similarity_search("what is the second document?", k=2)
+
+for i in result:
+    print(i.page_content)
 
 
