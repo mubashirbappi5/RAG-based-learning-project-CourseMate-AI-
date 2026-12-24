@@ -13,4 +13,10 @@ docs =[
     Document(page_content="This is the third document.", metadata={"source": "doc3"})
 ]
 
+embedding_model = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
+
+vectorstore = Chroma.from_documents(
+docs, embedding_model
+)
+
 
